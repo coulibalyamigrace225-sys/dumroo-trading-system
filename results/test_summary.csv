@@ -1,0 +1,9 @@
+scenario,rendement_total_%,rendement_annuel_%,pire_drawdown_%,mois_objectif_atteint_%,nombre_trades,taux_reussite_%
+Strategie (5 facteurs),14.42,3.45,-3.48,41.67,5.0,80.0
+"Strategie, frais doubles",14.12,3.38,-3.45,41.67,5.0,80.0
+Achat-conservation SPY,102.23,19.4,-18.73,58.33,,
+Sans F1_Tendance,8.58,2.09,-4.99,39.58,10.0,60.0
+Sans F2_Momentum,15.53,3.7,-4.09,45.83,6.0,83.33
+Sans F3_Repli,14.19,3.4,-2.9,39.58,8.0,75.0
+Sans F4_VIX,10.98,2.66,-3.61,41.67,6.0,66.67
+Sans F5_Conviction,12.66,3.05,-3.6,41.67,6.0,66.67
